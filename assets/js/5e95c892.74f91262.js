@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkthequestforge_wiki=self.webpackChunkthequestforge_wiki||[]).push([["668"],{6569(e,r,s){s.r(r),s.d(r,{default:()=>n});var t=s(4848);s(6540);var u=s(4164),a=s(4308),c=s(8287),i=s(2831),h=s(1085);function n(e){return(0,t.jsx)(a.e3,{className:(0,u.A)(c.G.wrapper.docsPages),children:(0,t.jsx)(h.A,{children:(0,i.v)(e.route.routes)})})}}}]);
